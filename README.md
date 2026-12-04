@@ -126,9 +126,6 @@ Conduce toda la entrevista en [Idioma]. Empieza presentándote como entrevistado
 - **Simulación de Entrevista**: un encabezado con la mezcla 3 + 3 + 2 y 8 preguntas. Las de comportamiento sin una historia en el perfil aparecen como «PLANTILLA – COMPLETA CON TU EXPERIENCIA» y las de brecha proponen un plan («me propongo…») sin inventar cursos en progreso.
 - **Entrevistador Virtual**: se presenta como entrevistador de una empresa de alimentos para el cargo de Analista de Datos Junior y hace una primera pregunta sobre datos o reportes. Califica cada respuesta de 1 a 5 y, tras 6 preguntas, entrega el resumen final.
 
-## Capturas
-<!-- Suban las imágenes a capturas/ y enlácenlas desde aquí con rutas relativas, por ejemplo ![App en ejecución](capturas/demo.png). Usen datos de prueba. -->
-<!-- LLENAR -->
 
 ## Siguiente paso
 <!-- Escriban una mejora concreta que harían después del evento. -->
