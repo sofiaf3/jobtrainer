@@ -8,9 +8,9 @@ JobTrainner
 
 ## Integrantes
 <!-- Una persona por línea: nombre — código del pasaporte del evento. Máximo cuatro personas. -->
-- Santiago Vargas Espitia — <!-- LLENAR: código -->
-- Laura Sofía Rivera — <!-- LLENAR: código -->
-- Juan José Guzmán Camacho — <!-- LLENAR: código -->
+- Santiago Vargas Espitia — CH357<!-- LLENAR: código -->
+- Laura Sofía Rivera — CH503 <!-- LLENAR: código -->
+- Juan José Guzmán Camacho — CH582<!-- LLENAR: código -->
 
 ## App en PartyRock
 <!-- Peguen la URL pública que copiaron al compartir la app. -->
